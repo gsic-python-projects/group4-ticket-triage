@@ -1,0 +1,15 @@
+T01|I cannot log in, my password is not working
+T02|I was charged twice for my subscription, please refund
+T03|The app crashes when I upload a photo
+T04|URGENT: someone hacked my account and changed my password
+T05|How do I change my profile picture?
+T06|Payment failed but money was deducted
+T07|The website is very slow today
+T08|I forgot my password
+T09|Please add a dark mode
+T10|Error 500 when I open the dashboard, urgent, customers are waiting
+T11|My invoice shows the wrong amount
+T12|I think there is an unauthorised login on my account
+T13|The download button does nothing
+T14|Can I get a receipt for last month?
+T15|Everything is down, we cannot work!
